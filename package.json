@@ -1,0 +1,18 @@
+{
+  "name": "mitk-login-system",
+  "version": "1.0.0",
+  "description": "MITK full-stack login/signup system using Node.js, Express, MongoDB, and EJS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "ejs": "^3.1.10",
+    "express": "^4.18.2",
+    "mongoose": "^8.19.2"
+  }
+}
